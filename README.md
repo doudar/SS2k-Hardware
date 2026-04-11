@@ -1,8 +1,8 @@
 # SS2k-Hardware
-
+ <p> <img src="./Pictures/Version3_OnBike.jpg" alt="V3 integrated PCB build on bike" width="280" /></p>
 Hardware design assets for SmartSpin2k are maintained in this repository.
-  <img src="./Pictures/Version3_OnBike.jpg" alt="V3 integrated PCB build on bike" width="280" />
-  
+
+
 ## Hardware overview
 
 SmartSpin2k hardware is organized into versioned designs plus shared components:
