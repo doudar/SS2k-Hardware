@@ -1,11 +1,11 @@
 # SS2k-Hardware
 
 Hardware design assets for SmartSpin2k are maintained in this repository.
-
+  <img src="./Pictures/Version3_OnBike.jpg" alt="V3 integrated PCB build on bike" width="280" />
+  
 ## Hardware overview
 
 SmartSpin2k hardware is organized into versioned designs plus shared components:
-  <img src="./Pictures/Version3_OnBike.jpg" alt="V3 integrated PCB build on bike" width="280" />
 - [V3 - Integrated PCB](./Hardware/V3%20-%20Integrated%20PCB): newest integrated case + PCB workflow
 - [V2 - Through Hole](./Hardware/V2%20-%20Through%20Hole): DIY through-hole option with Direct Mount, Universal Mount, and Ultra Short variants
 - [V1 - Archive](./Hardware/V1%20-%20Archive): legacy replacement parts
