@@ -13,3 +13,7 @@ The 95 mm arm included with the S29 kit was too long for this S38. Use the S29 c
 This is one owner-reported mechanical fit. Other S38 variants, emergency-stop clearance, sensor compatibility, and ERG operation were not verified. Check alignment and full, unobstructed push-to-stop travel before use.
 
 See the [S29 reference photos](../Merach%20S29/) and [arm length table](../../../Arm/readme.md).
+
+## Installed reference photo
+
+![Side view of the SmartSpin2k installed on a Merach S38, showing the knob cup, arm, and frame mount](s38-installed.jpg)
