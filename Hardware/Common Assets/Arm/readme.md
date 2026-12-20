@@ -20,6 +20,7 @@ LeMond|RevMaster|Any|75
 Life Fitness|ICG 8|Any|35-60
 Merach|S26|Any|70
 Merach|S29|Any|95
+Merach|S38|Owner-reported|70 ([S38 fit note](../Inserts/Design_Reference_Photos/Merach%20S38/README.md))
 Peloton|Bike|Any|75 (90 for slammed bars)
 PooBoo|?|Any|60-80
 PooBoo|616M2|Any|50
